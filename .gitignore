@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 *.pyc
 lab14_screenshots/
+lab15_screenshots/
+.coverage
+coverage.json

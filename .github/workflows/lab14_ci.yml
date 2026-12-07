@@ -25,7 +25,10 @@ jobs:
           pip install -r requirements.txt
 
       - name: Lint with Ruff
-        run: ruff check lab14_test_ci.py
+        run: ruff check lab15_core.py lab15_test_suite.py lab15_perf_security.py lab14_test_ci.py
+
+      - name: Run Lab 15 Comprehensive Tests & Coverage
+        run: pytest lab15_test_suite.py -v --cov=lab15_core --cov=lab12_api
 
       - name: Run CI Unit Tests (Lab 14)
         run: pytest lab14_test_ci.py -v

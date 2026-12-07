@@ -1,0 +1,89 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "performance": [
+    {
+      "vus": 10,
+      "requests_per_vu": 5,
+      "total_requests": 50,
+      "success_count": 50,
+      "error_count": 0,
+      "error_rate_pct": 0.0,
+      "total_duration_s": 0.2061,
+      "throughput_rps": 242.59,
+      "avg_response_ms": 38.72,
+      "min_response_ms": 24.01,
+      "p95_response_ms": 62.42,
+      "max_response_ms": 66.59
+    },
+    {
+      "vus": 25,
+      "requests_per_vu": 5,
+      "total_requests": 125,
+      "success_count": 125,
+      "error_count": 0,
+      "error_rate_pct": 0.0,
+      "total_duration_s": 0.3739,
+      "throughput_rps": 334.3,
+      "avg_response_ms": 60.96,
+      "min_response_ms": 16.12,
+      "p95_response_ms": 95.39,
+      "max_response_ms": 103.6
+    },
+    {
+      "vus": 50,
+      "requests_per_vu": 5,
+      "total_requests": 250,
+      "success_count": 250,
+      "error_count": 0,
+      "error_rate_pct": 0.0,
+      "total_duration_s": 0.6783,
+      "throughput_rps": 368.56,
+      "avg_response_ms": 88.73,
+      "min_response_ms": 22.35,
+      "p95_response_ms": 141.47,
+      "max_response_ms": 171.95
+    }
+  ],
+  "security_headers_audit": {
+    "endpoint": "/docs",
+    "status_code": 200,
+    "headers_checked": [
+      {
+        "header": "X-Content-Type-Options",
+        "present": false,
+        "value": null
+      },
+      {
+        "header": "X-Frame-Options",
+        "present": false,
+        "value": null
+      },
+      {
+        "header": "Content-Security-Policy",
+        "present": false,
+        "value": null
+      }
+    ],
+    "missing_count": 3,
+    "residual_defects": [
+      {
+        "header": "X-Content-Type-Options",
+        "severity": "Low",
+        "status": "Open (Residual Defect)",
+        "description": "Missing HTTP security header: X-Content-Type-Options"
+      },
+      {
+        "header": "X-Frame-Options",
+        "severity": "Low",
+        "status": "Open (Residual Defect)",
+        "description": "Missing HTTP security header: X-Frame-Options"
+      },
+      {
+        "header": "Content-Security-Policy",
+        "severity": "Low",
+        "status": "Open (Residual Defect)",
+        "description": "Missing HTTP security header: Content-Security-Policy"
+      }
+    ]
+  }
+}

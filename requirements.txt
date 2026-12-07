@@ -4,4 +4,6 @@ requests
 httpx
 pytest
 pytest-bdd
+pytest-cov
 ruff
+pylint
